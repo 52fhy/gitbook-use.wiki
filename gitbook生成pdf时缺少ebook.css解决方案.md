@@ -1,0 +1,1 @@
+找到 `C:\Users\YJC\.gitbook\versions\3.2.3\lib\output\website`，将`copyPluginAssets.js`文件中67行和112行的“confirm: true” 改为：“confirm: false”。
